@@ -5,7 +5,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Year:** 2001 (inferred: project L1202A Console: L1202A, which it is about (traced))
 - **Console:** Archived - Done - L1202A Console
 - **Project:** L1202A Console
-- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Consoles/Archived - Done - L1202A Console/L1202A - P04.jpg`
+- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Consoles/Archived - Done - L1202A Console/L1202A - [DWG 14-002-02-001] - P04.jpg`
 - **SHA-256:** `4ccde3af6d33563c985c1e494cf29a372b12e780acbfcc3b5793f8e26dc78555`
 - **Size:** 141,223 bytes
 - **Pages:** 1
